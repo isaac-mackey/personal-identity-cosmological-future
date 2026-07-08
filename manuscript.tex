@@ -1,0 +1,341 @@
+%Version 3.1 December 2024
+% See section 11 of the User Manual for version history
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%                                                                 %%
+%% Please do not use \input{...} to include other tex files.       %%
+%% Submit your LaTeX manuscript as one .tex document.              %%
+%%                                                                 %%
+%% All additional figures and files should be attached             %%
+%% separately and not embedded in the \TeX\ document itself.       %%
+%%                                                                 %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%\documentclass[referee,sn-basic]{sn-jnl}% referee option is meant for double line spacing
+
+%%=======================================================%%
+%% to print line numbers in the margin use lineno option %%
+%%=======================================================%%
+
+%%\documentclass[lineno,pdflatex,sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style
+
+%%=========================================================================================%%
+%% the documentclass is set to pdflatex as default. You can delete it if not appropriate.  %%
+%%=========================================================================================%%
+
+%%\documentclass[sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style
+
+%%Note: the following reference styles support Namedate and Numbered referencing. By default the style follows the most common style. To switch between the options you can add or remove Numbered in the optional parenthesis. 
+%%The option is available for: sn-basic.bst, sn-chicago.bst%  
+ 
+%%\documentclass[pdflatex,sn-nature]{sn-jnl}% Style for submissions to Nature Portfolio journals
+%%\documentclass[pdflatex,sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style
+%%\documentclass[pdflatex,sn-mathphys-num,anonymous]{sn-jnl}% Math and Physical Sciences Numbered Reference Style
+\documentclass[pdflatex,sn-mathphys-ay]{sn-jnl}% Math and Physical Sciences Author Year Reference Style
+%%\documentclass[pdflatex,sn-aps]{sn-jnl}% American Physical Society (APS) Reference Style
+%%\documentclass[pdflatex,sn-vancouver-num]{sn-jnl}% Vancouver Numbered Reference Style
+%%\documentclass[pdflatex,sn-vancouver-ay]{sn-jnl}% Vancouver Author Year Reference Style
+%%\documentclass[pdflatex,sn-apa]{sn-jnl}% APA Reference Style
+%%\documentclass[pdflatex,sn-chicago]{sn-jnl}% Chicago-based Humanities Reference Style
+
+%%%% Standard Packages
+%%<additional latex packages if required can be included here>
+
+\usepackage{graphicx}%
+\usepackage{multirow}%
+\usepackage{amsmath,amssymb,amsfonts}%
+\usepackage{amsthm}%
+\usepackage{mathrsfs}%
+\usepackage[title]{appendix}%
+\usepackage{xcolor}%
+\usepackage{textcomp}%
+\usepackage{manyfoot}%
+\usepackage{booktabs}%
+\usepackage{listings}%
+
+\usepackage{mathrsfs}
+\usepackage{anyfontsize}
+\usepackage{tablefootnote}
+\usepackage{makecell}
+%%%%
+
+% Section headings (very conservative)
+\usepackage{titlesec}
+
+\usepackage{geometry}
+% \geometry{margin=1in}
+
+\titleformat{\section}
+  {\normalfont\bfseries}{\thesection}{1em}{}
+
+\titleformat{\subsection}
+  {\normalfont\bfseries}{\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\normalfont\itshape}{\thesubsubsection}{1em}{}
+
+\titlespacing*{\section}{0pt}{2ex}{1ex}
+\titlespacing*{\subsection}{0pt}{1.5ex}{0.75ex}
+
+% Prevent widows/orphans
+\widowpenalty=10000
+\clubpenalty=10000
+
+% Lists
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.5em, itemsep=0.25em}
+\setlist[enumerate]{leftmargin=1.5em, itemsep=0.25em}
+
+\raggedbottom
+%%\unnumbered% uncomment this for unnumbered level heads
+
+\begin{document}
+
+\title[Personal Identity in the Cosmological Future]{Personal Identity in the Cosmological Future}
+
+\author{\fnm{Anonymous}\sur{Author}}
+
+\abstract{
+Immortality is traditionally a mythical or metaphorical attribute of eternal longevity, accessible only to gods and characters in stories. In the view of modern medicine and biology, mortality arises from biological accidents like cancer and aging, and as a goal of transhumanism, immortality requires only that these accidents are prevented or solved by technology. Contemporary cosmology, however, appears to restrict immortality totally. It predicts far-future processes—such as entropic heat death, accelerated cosmic expansion, and false vacuum decay—that destabilize all forms of matter, energy, and information in the future time of the observable universe. Speculative strategies exist for preserving free energy, matter, and information, but analysis of what these strategies mean for the psychological identity and subjective experience of immortals employing these strageties is lacking. This paper evaluates cosmological survival strategies not in terms of their plausibility or feasibility, but how they preserve personal identity for beings that persist. We use existing literature to justify the importance of five features of personal identity: embodiment, causal continuity, episodic memory, and human-likeness, and assess each strategy preserves each feature. We argue that the strategy of mind-uploading is the best candidate for surviving the cosmological future, balancing the perservation of personal identity with potential for near-term investigation.
+}
+
+\keywords{personal identity; immortality; cosmological futures; mind-uploading; philosophy of mind}
+
+%%\pacs[JEL Classification]{D8, H51}
+
+%%\pacs[MSC Classification]{35A01, 65L10, 65L12, 65L20, 65L70}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+An immortal person cannot die, regardless of their circumstances and environment. Presumably, they will exist forever. The concept of immortality has existed since pre-history as an attribute of gods, a mythical reward, and an eternal curse \citep{Eliade1963, Bernstein1996}. Early mechanisms that conferred immortality were interventions by divine beings or mystical artifacts, later pseudoscientific medicine and alchemical treatments. In the view that dominated antiquity through Isaac Newton up to the mid-20th century \citep{BondiGold1948}, the universe had a static cosmology and indivisible atoms, free energy from the Sun was limitless, and the surface of the Earth indefinitely habitable. This worldview makes immortality physically plausible, requiring only sufficiently advanced internal biology and medicine to prevent disease and repair aging bodies.
+
+Modern physics and cosmology, however, have fundamentally altered this picture. The 19th and 20th century uncovered fundamental relationships between matter, energy, space, and time that appear to make immortality, biological or otherwise, impossible. Contemporary cosmology predicts a range of far-future processes that will permanently degrade all structures of matter and energy: the universe's ever-increasing entropy reaching maximum and the total loss of free energy (heat death); accelerated cosmic expansion stretching spacetime infinitely thin via dark energy (the Big Rip); false vacuum decay potentially eliminating or transforming the fundamental forces of the Standard Model \citep{ColemanDeLuccia1980}; gravitational collapse into singularities; or dispersal into a conformal singularity \citep{penrose2024ccc}. For detailed explanations of these scenarios, see \citep{Mack2021}. While the timelines of these processes pose no threat for billions of years, and exact details remain matters of scientific debate \citep{Greene2021}, it is highly likely that human life cannot survive such processes in its present form. Thus, any beings aspiring to be immortal must eventually address cosmological threats through novel approaches in preserving free energy, stabilizing spacetime, or manipulating information.
+
+In physics-inspired literature on far-future survival, some recurring {\it survival strategies} appear, aimed at enabling indefinite existence under the far-future conditions. These include: transferring minds from biological to computational substrates, i.e., whole-brain emulation, i.e., mind-uploading \citep{Rothblatt2014}; Everettian branching arguments  \citep{Gupta2016}; cosmic engineering \citep{Greene2021}; and identifying with instances of oneself with the set of all logically consistent, relational structures, i.e., the mathematical multiverse \citep{Tegmark2008}.
+
+These survival strategies can be evaluated for their feasibility to implement by a civilization like our own or for their likelihood to succeed against various far-future processes. Absent from existing work on far-future survival strategies is evaluation of their ability to sustain not just civilizations or biological life, but their ability to sustain personal identity: the sense of oneness human minds have with past and future versions of themselves. Each survival strategy makes assumptions about the environment of, the composition of, and sometimes the causal relationship between past, present, and future selves. These factors affect how a brain and mind maintain an identity over time, so the maintenance of personal identity cannot be taken for granted by a survival strategy. Furthermore, 
+
+The paper makes three contributions. First, we recognize cosmological facts and existing work on the cosmological future does not address issues regarding personal identity, which is essential for understanding the nature of immortality. Second, we distinguish features of personal identity along which we will evaluate survival strategies—embodiment, causal continuity, episodic memory, human-likeness, epistemic accessibility—and motivate them from philosophical and psychological literature. Rather than defending a single necessary-and-sufficient account of personal identity, we use points of disagreement and alternative paradigms to cover broad dimensions of identity Finally, we observe that the most metaphysically robust survival strategies tend to be further away technologically, whereas the most empirically accessible strategies lack traditional embodiment and the requirement of verification.
+
+\subsection{Methodological Approach and Scope}
+
+This paper treats our set of identity criteria not as jointly necessary conditions, but as different dimensions along which survival strategies can be evaluated. This approach is motivated by two considerations.
+
+First, no consensus theory of personal identity exists. Psychological continuity theories \citep{Parfit1987}, biological organism views \citep{Olson1997}, and narrative self-constitution accounts \citep{Schechtman1996} each capture intuitions but facing compelling objections, thus they cannot claim completeness. Rather than presupposing any single theory, we extract criteria that are variously emphasized across competing theories.
+
+Second, practical decisions about survival may not require resolving all theoretical disputes. As \citep{McMahan2002} argues, what matters for practical purposes—making decisions about one's future—may differ from the metaphysical questions of numerical identity. A strategy might fail to preserve identity according to some theories while nonetheless preserving everything that gives individuals reason to care about their continued existence. By widening our criteria to cover a variety of possible interests, we aim for more engagement with implementations and interests of transhumanists, rather than an exact but fragile definition of personal identity. 
+
+The remainder of this paper proceeds as follows. Section 2 establishes our analytical framework by identifying criteria of personal identity—embodiment, causal continuity, episodic memory, human-likeness, epistemic accessibility—drawn from competing philosophical and psychological theories of the self. Section 3 applies these criteria to evaluate cosmological survival strategies: mind-uploading, Everettian quantum branching, cosmic engineering, and mathematical/anthropic approaches. For each strategy, we evaluate which criteria of identity are preserved and which are compromised, and render a binary yes/no judgment for each criterion. Section 4 synthesizes these findings, examining trade-offs between different strategies and criteria. Section 5 concludes by drawing implications for what counts as genuine survival, motivating mind-uploading as a provisional goal, and identifying open questions for future research.
+
+\section{Criteria for Personal Identity}\label{sec:persistent}
+
+The problem of personal identity concerns the persistence conditions of persons over time, especially under psychological change, bodily replacement, duplication, or technological substrate transition. Contemporary debates distinguish between three main approaches to defining personal identity: psychological continuity theories \citep{Locke1975Essay, Parfit1987, shoemaker2003persons}, which ground identity in mental connections; biological theories \citep{Olson1997}, which identify persons with the bodies and brains of living organisms; and constitution views \citep{Baker2000, Schechtman1996}, which combine psychological and physical elements through a cohesive narrative.
+
+In order to evaluate these competing theories under a common framework, we distill these theories into the following criteria. We do not claim this list is exhaustive or that each is logically disjoint from all others; rather, we recognize concepts that hold importance across many theories of identity and mind. The five criteria we use, expanded in detail below, are:
+\begin{enumerate}
+\item {\it embodiment}: there is a physical body,
+\item {\it causality}: there is a chain of cause and effect linking past and future selves,
+\item {\it episodic memory}: past experiences can be remembered,
+\item {\it human-likeness}: subjective experience resembles the present human condition (circa 2025), and
+\item {\it epistemic accessibility}: the future existence of the self is empirically observable.
+\end{enumerate}
+
+\subsection{Embodiment}
+
+Embodiment is the presence of a physical form that creates and propagates the self. Modern humans are each embodied by a biological organism that sustains a neuron-based brain. To consider the competing reductionist/dualist perspective: in a reductionist view, all phenomena have a physical form, so each aspect of identity has physical grounding in the body and all mental feature, including personal identity, are completely embodied. Dualists consider some key mental processes like qualia or consciousness not reducible to the physical form, thus escaping embodiment. Nonetheless, in both views, identity is a product of the body and the body is the seat of the self in the physical world. We do not claim embodiment is necessary for personal identity in all theories, only that it represents an important criterion in most, particularly biological approaches \citep{Olson1997} and constitution views \citep{Baker2000}.
+
+\subsection{Causality}
+
+Causality is the relationship of cause and effect, a link in time from past events to future events the past events affect or explain. In the context of identity, a person's past is a significant cause of their future, because their actions and decisions carry effects far into their future. For practical purposes, an individual's conception of their past and future selves must conform to cause-and-effect relationship so that they can order these ``past'' and ``future'' selves in time. The absence of causality undermines the connection between past and future that defines mental processes like decision-making and learning.
+
+Causality requires more than statistical correlation or abstract similarity. When evaluating survival strategies, we apply Shoemaker's (2003) criterion that identity requires ``immanent causation''—causal connections that operate through the persisting entity rather than merely producing a similar entity. This rules out strategies based purely on statistical duplication, as in Mathematical Universe and anthropic approaches, where qualitative identity is sufficient to extend oneself to mathematically probable doppelgangers exists in the future, on another planet, or even in a different multiverse.
+
+Relying on causality to establish identity allows flexibility from biological and constitution views, as exemplified by strategies like mind-uploading, where {\em only} information persists between past and future self. Recent discussions of uploading emphasize that causal dependence alone may be insufficient when the process permits branching, backup restoration, or parallel instantiation. In such cases, causal continuity becomes compatible with multiple equally valid future selves, which challenges most views that personal identity cannot be divided into multiple entities.
+
+\subsection{Episodic memory}
+
+Episodic memory enables the self to access its experience of the past; specifically, episodic memories are memories of experiencing a past event as a subject \citep{Tulving1972, Tulving2002}, in contrast to the ability to recall facts about oneself or an event in one's life. This type of memory is tightly linked to consciousness, wherein one remembers {\it what it is like} to be the past version of their self. This criteria is important in psychological theories of personal identity, emphasizing an individual's perceptions and conscious experience over their body, personal history, and circumstances.
+
+Episodic memories recognize the path of causality in one's past, as human memory stores and evoke events from one's past that have significance to their life's narrative and self-concept. Unfortunately, memories may be unreliable, as in cases of false memories. But even false episodic memories can provide a strong sense of personal identity. Separating episodic memory and causality becomes important when evaluating cosmological survival strategies. Immortals may lose circumstantial evidence of their past due to the degradation of information from entropy or decaying matter. While this degradation forms holes in the chain of causality, the loss of identity can may be mitigated by storing episodic memories, which only need to explain subjective experiences, not world- and body-states. Alternatively, Schechtman (1996) argues that preserving episodic memory content is insufficient; memories must be integrated into a coherent narrative self-conception, suggesting that episodic memory is incomplete without wider context of the world- and body-state.
+
+\subsection{Human-likeness}
+
+Human-likeness describes when a human's future identities and experiences are recognizably similar to the current human form, e.g., having most of the Homo sapien biological phenotype, experiencing a singular linear timeline, using natural language rather than formal language. We specify {\it human}-likeness because it is relevant to human immortality; we could apply a different concept of similarity in a discussion for a different class of species or entities. This limitation to human-likeness focuses our discussion from any persistent structures of matter and energy of interest to physicist, cosmologists, and engineers, to only minds and brains of interest to philosophers, psychologists, and transhumanists.
+As such, human-likeness is not proposed as a metaphysical necessity for identity, but as a constraint on survival that preserves the practical significance of identity for present human agents.
+
+Another benefit of limiting future selves to those with human-likeness is the devaluing of survival strategies that optimize for survival above retaining a functional identity. For example, one survival strategy might be to gradually transform to a block of indestructible and inanimate dark energy or pure vacuum. In this case, the subjective experience would become radically non-human. Accordingly, strategies that maintain human-like phenomenology preserve narrative identity even if evidence of causality or episodic memories are lost.
+
+We recognize that some consider mortality to be a fundamental human trait \citep{Williams1973}, in which case immortality is in direct conflict with human-likeness. The belief that humans are fundamentally mortal is not held by transhumanism, which dismisses mortality as a biological accident and often favors changes to the human condition enabled by technology and rationalist ideals. Maintaining human-likeness promotes the spirit of human aspirational immortality, i.e., sustaining conscious experience, deliberate agency, decision-making, creative endeavour.
+
+\subsection{Epistemic accessibility}
+
+Epistemic accessibility exists when the future existence of the self is empirically verifiable by the self in the present. This is satisfied when the self can observe evidence that the future selves will exist, e.g., resources for sustenance are available; there are no immediate, existential threats like an asteroid impact; their continued, indefinite existence seems highly likely. Epistemic accessibility challenges strategies that have less value as empirical or scientific claims, such as strategies using inaccessible parallel universes, the multi-verse, or possible worlds \citep{Lewis1986}. This criteria aligns with our treatment of immortality as a practical problem to be solved and the view that survival should be action-guiding for the present agent. If a purported survival strategy is in principle inaccessible, it cannot rationally ground prudential concern in the way ordinary survival does.
+
+This criteria is particularly vulnerable in the cosmological future. As the universe evolves toward states of increasing entropy, accelerating expansion, and eventual heat death, the empirical basis for expecting the indefinite persistence of any physical or computational substrate erodes. Even strategies that are verifiable on human or civilizational timescales—such as biological longevity, digital preservation, or space-faring redundancy—lose epistemic accessibility when projected against horizons where matter becomes inaccessible, energy gradients vanish, or causal contact is severed. At such scales, claims of continued existence cease to be grounded in observable evidence available to the present self and instead revert to extrapolation, undermining epistemic accessibility on the timescales where our discussion matters most.
+
+\section{Survival Strategies in the Cosmological Future}\label{sec:strageties}
+
+The criteria established in the previous section—embodiment, causal continuity, episodic memory, human-likeness, and epistemic accessibility—provide the framework for our analysis. These criteria distinguish previous studies of the indefinite persistence of information or structure \citep{Dyson1979,Tipler1997} from our study of preserving personal identity. In this section, we consider five classes of survival strategies proposed by physicists and transhumanists for withstanding cosmological time. We examine: mind-uploading, the most technologically concrete and widely discussed approach; Everettian quantum branching, which preserves ordinary embodiment through the many-worlds interpretation; cosmic engineering, aiming to use technology to manipulate fundamental physics; and the Mathematical Universe Hypothesis grounding survival in the statistical prevalence of copies across (all) mathematically consistent structures. For each strategy, we identify its key motivations and goals, then evaluate its implications for our five identity criteria. Each criterion receives a binary Yes/No judgment, with these assessments summarized in Table 1 at the end of the section to facilitate direct comparison across strategies.
+
+\subsection{Mind-Uploading}
+
+Mind-uploading refers to copying and transferring personality, mental states, memories, and cognitive processes from a brain into a computational medium. hypothetical mind-uploading processes models have been explored seriously by transhumanists since the introduction of functional and anatomical brain imaging \citep{Rothblatt2014, Turchin2024}. In contemporary science, mind-uploading remains speculative. While neuroscience has made progress in mapping neural circuits and correlating brain states with cognition, no existing technology can capture the fine-grained dynamical, biochemical, and embodied processes plausibly required to reproduce a human mind. Current state-of-the-art efforts—such as whole-brain emulation, large-scale neural simulation, and brain–computer interfaces—at best model isolated subsystems or coarse functional patterns, falling far short of a verified, end-to-end implementation of personal-level cognition in a computational substrate \citep{Saito2024_FutureWholeBrainSimulations, Lebedev2019_BCIProgress}.
+
+The advantages of such an approach with respect to immortality are obvious. Digital media are easily copied into stable storage mechanisms, far more protection from death than a biological brain. The environmental factors needed to maintain homeostasis in the body and brain are far more difficult than maintaining a power source sufficient to run a brain-equivalent computer. Moreover, a computational substrate permits redundancy, error correction, and migration across hardware platforms, enabling continuity of mental processes in the face of unexpected and systematic failures that would be fatal to biological systems.
+
+(1) {\bf Embodiment}: mind-uploading weakly satisfies embodiment at best. While a computational system executing cognitive processes is undeniably a physical system, digitization severs the tight coupling between identity and a persisting body. The uploaded mind exists as data whose realization depends on an interpreter—hardware, software, and execution context—none of which uniquely instantiate the person rather than merely implement them. Because multiple identical realizations can exist simultaneously, embodiment becomes non-exclusive and non-contiguous, undermining the role of a single body as the locus of identity. On embodiment-based accounts, mind-uploading therefore fails to preserve the bodily continuity characteristic of human selves.
+
+This evaluation depends on how we understand embodiment. On a functionalist view \citep{Putnam1967, Dennett1991}, mental states are multiply realizable: any system implementing the right functional organization realizes those states, including computational systems. If persons are essentially patterns of functional organization, then uploaded minds are fully embodied. However, biological naturalists \citep{Olson1997, Searle1992} reject multiple realizability for phenomenal consciousness, arguing that subjective experience may depend essentially on biological processes. On this view, digital substrates cannot support genuine consciousness, and thus cannot embody persons.
+
+The constitution view \citep{Baker2000} offers a middle path: persons are constituted by, but not identical to, their physical substrates. An uploaded mind might constitute a person if it realizes first-person perspective—the capacity for self-awareness and self-representation. Whether digital systems can realize first-person perspectives remains disputed \citep{Chalmers2022}.
+
+Notably, for cases of whole-brain emulation and mind-uploading, wherein a brain or mind is mapped into a computer and run in a simulated environment, does this constitute embodiment? Does a physical computer storing datasets of human-inspired neural connections or personality traits comprise a body? What if those datasets are used to run a mental program with powers of cognition, with a stream of consciousness? All of the information about the mind appears to be present or in theory, can be computed. Our hesitation to consider a mental dataset as an embodiment lies in the requirement for the dataset to be {\it interpreted}. Given a mental dataset, or a mind-file \citep{Rothblatt2014}, another computer program is required to interpret the dataset into an active mind. In cases where the interpretation program has not yet been written or different interpreters introduces non-trivial differences in the resulting mind and identity, the boundary of the self is much less clear than as in the relationship between biological brain and human mind. The separation between the dataset and how the dataset becomes a mind constitutes a weak relationship between body and identity, prompting our skepticism of digital representations as a form of embodiment.
+
+(2) {\bf Causality}: causality is preserved insofar as the uploaded entity is generated by a causal process that depends on the prior brain state. The upload is not a spontaneous duplicate but a downstream product of scanning, copying, and reconstruction that encodes information derived from the original mind. This satisfies causal-continuity theories of identity, provided that the copying process is sufficiently fine-grained and non-random. However, causal continuity alone does not settle whether identity is preserved or merely replicated, especially in cases where multiple uploads are created.
+
+Nozick's (1981) ``closest continuer'' theory illuminates a problem of multiple uploads: if multiple uploads are created, which (if any) is identical to the original? The closest continuer theory holds that person A at time $t_1$ is identical to person B at $t_2$ only if B is causally continuous with A and no other person at $t_2$ is a closer continuer. This generates the fission problem: if two identical uploads are created simultaneously, neither is the closest continuer, so neither is identical to the original. But this seems absurd—why should the creation of a second copy affect whether the first survives \citep{Parfit1987}? Parfit's response is that strict identity doesn't matter. What matters is psychological continuity and connectedness, which both uploads possess. On this view, fission preserves what matters in survival even if it doesn't preserve identity in a strict numerical sense.
+
+(3) {\bf Episodic memory}: A successful mind-uploading robustly preserves episodic memory at the informational level: memories of past experiences, including their narrative structure and emotional salience, are present in the brain, so they can be copied and reinstated as faithfully as other higher-order mental data. If episodic memory is understood functionally—as the capacity to recall past experiences as one’s own—then uploaded minds can satisfy this criterion. The remaining uncertainty concerns whether reinstated memory representations support genuine first-person recollection or only behavioral and verbal reports of remembering. This ambiguity stems from unresolved questions about consciousness rather than memory storage itself.
+
+(4) {\bf Human-likeness}: Human-likeness is conditionally satisfied. Uploaded minds can be embedded in simulated environments that reproduce human sensory modalities, temporal experience, language use, and social interaction. From a behavioral and phenomenologically standpoint, such minds may be indistinguishable from biological humans. However, if human-likeness is taken to include operationally constraints tied to biological embodiment—such as grounding in organic sensation—then digital instantiations do not meet the mark. Thus, mind-uploading preserves human-likeness phenomenologically, but not operationally.
+
+(5) {\bf Epistemic accessibility}: Mind-uploading is comparatively strong on epistemic accessibility. Third-person observers can empirically test continuity of memory, personality, reasoning, and behavior by interacting with uploaded minds, even prior to the death of the biological original (in which case the mind-uploading procedure could be tuned especially well) . This allows partial verification of psychological and causal continuity. Notably, epistemic accessibility breaks down at the level of first-person consciousness: the hard problem of consciousness asserts that no external test can determine whether subjective experience persists or merely appears to persist \citep{Chalmers2017} and the digitization of the subject does not change this difficulty \citep{Chalmers2022}. Integrated Information Theory (IIT) proposes quantitative measures for consciousness that a third-party could apply to an uploaded mind \citep{Tononi2008}, but IIT has yet to propose specific algorithmic procedures. Mind-uploading thus offers unprecedented empirical access to many aspects of identity, while leaving the core phenomenological question of consciousness unresolved.
+
+\subsection{Everettian Quantum Branching}
+
+The Everettian interpretation of quantum mechanics suggests that every coherent state of the universal quantum wave-function exists as a branch of the quantum multiverse \citep{Han2021,Greene2021}. This interpretation, first proposed by Hugh Everett in his 1957 doctoral thesis \citep{Everett1957}, resolves the quantum measurement problem by eliminating wavefunction collapse: instead of one outcome being "selected" probabilistically, all possible outcomes occur in parallel branches of reality \citep{Wallace2012,Vaidman2021}. The implications for personal survival are striking: if consciousness tracks physical continuity within branches, then any life-ending quantum event—such as radioactive decay triggering a fatal process—necessarily has complementary branches where that decay does not occur and the observer survives \citep{Tegmark1998_quantum}. This reasoning underlies proposals for "quantum immortality," wherein an observer can never experience their own death from their subjective first-person perspective, since by definition they can only observe branches in which they continue to exist \citep{Moravec1988}.
+
+This implies any life-ending event that doesn't destroy the entire wavefunction is complemented by a branch where that event does not occur. These branches contain a physically realized, normal human self, meaning this strategy maintains embodiment and human-likeness. The unitary evolution of the quantum state, which is not just causal but time-reversible, preserves causality, but they are only maintained by the system as a whole: events that cause death will never be observed in an immortal branch \citep{Gupta2016}. It is possible to imagine a mind-hosting quantum computer that only collapses if the mind survives, but this machine would be subject to other destabilizing physical processes like entropy.
+
+(1) {\bf Embodiment}: Everettian quantum branching preserves embodiment in the strongest possible sense: in each surviving branch, the individual continues to exist as a fully realized physical organism governed by the same biological and physical laws. No transition of substrate or re-instantiation occurs; the body that survives is numerically continuous with the pre-branching body within that branch. Unlike digital or informational strategies, quantum branching does not weaken embodiment through abstraction or replication, but rather maintains ordinary physical persistence locally, even as the global wavefunction branches.
+
+(2) {\bf Causality}: causality is preserved through the unitary, deterministic evolution of the universal wavefunction. Each future branch arises lawfully from prior physical states, ensuring that the surviving observer is causally descended from their past self. However, causality operates globally rather than from the first-person perspective: branches in which death occurs are equally causally legitimate but subjectively inaccessible. As a result, agents in immortal branches experience a form of otherwise unexplainable invulnerability, where actions that would normally be lethal consistently fail to terminate experience, despite being causally efficacious in other branches.
+
+(3) {\bf Episodic memory}: episodic memory is preserved within each surviving branch, as the physical brain supporting memory formation and recall remains intact. Observers retain memories of near-death events escaped seemingly by luck (in reality, due to anthropic effects). They integrate these events into a continuous autobiographical narrative. Importantly, memory does not encode the branching structure itself; the subject remembers improbably surviving, not branching. This allows psychological continuity to persist seamlessly, even though the survival is statistically exceptional from a third-person perspective.
+
+(4) {\bf Human-likeness}: human-likeness is fully preserved in Everettian survival, as no transformation of body, cognition, or phenomenology is required. The surviving self remains biologically human, embedded in an ordinary physical and social environment, experiencing time, agency, emotion, and vulnerability as before—albeit with increasingly anomalous survival history. Unlike other cosmological strategies, quantum branching does not require adaptation to exotic substrates, altered laws of physics, or radically non-human forms of experience.
+
+(5) {\bf Epistemic accessibility}: Everettian survival fails decisively. The Everettian interpretation is not a universally accepted fact of quantum mechanics; other leading interpretations, e.g., the Copenhagen interpretation, dismiss the creation of distinct branching universes that is the foundation of this strategy. Furthermore, even in the Everettian interpretation, access to other branches is impossible. The existence of other branches is not empirically accessible, and no experiment can confirm that one’s continued survival is due to branching rather than extreme luck within a single-world interpretation. This produces a paradoxical form of immortality that is metaphysically robust yet epistemically opaque.
+
+This raises a deeper question: does unverifiable immortality matter? If survival in other branches can never be observed, predicted, or acted upon, is this truly a ``strategy''? Parfit argues that personal identity should be derived from prudential concern, which requires some epistemic access to one's future self. If one can never know which branch contains their future self, or even whether branching occurs, this severs the connection between present deliberation and future welfare that grounds prudential rationality.
+
+Even with no epistemic accessibility, Everettian strategies may still matter for present attitudes, especially if one believes the Everett interpretation. This parallels how we care about our future self despite uncertainty about the future and our future mental states: we hope that casual and episodic continuity will persists, grounding prudential concern \citep{shoemaker2003persons}.
+
+\subsection{Cosmic Engineering}
+
+Advanced technological civilizations may control astrophysical or cosmological resources and manipulate those resources along with the laws of physics to sustain themselves. Proposals in this direction include accumulating galaxy-size mass to prevent local inflation, extracting energy from the vacuum or dark energy to counter entropic heat death indefinitely, and containing civilizations in white-hole spheres to protect them from false vacuum collapses triggered outside the sphere. We refer to these proposals collectively as the cosmic engineering strategy. This strategy is attractive because it creates locally friendly cosmological conditions where the familiar processes of the Standard Model can be maintained, allowing humans to exist in their present form. It is also verifiable in principle, since progress in controlling energy and matter can be empirically observed. The limitation of this strategy is that it requires enormous advances in physics, effectively the resolution of most outstanding questions in physics. This strategy is less of a defined path forward, rather a name for achieving a Theory of Everything in physics and corresponding application of this theory to engineering problems.
+
+(1) {\bf Embodiment}: the cosmic engineering strategy preserves embodiment by maintaining a continuous, localized physical substrate capable of supporting a persisting self. The proposal to inhabit or construct bodies from exceptionally stable particles—such as electrons, neutrinos, or dark matter \citep{Borexino:2015tka}—extends the concept of embodiment beyond biological matter while preserving its essential feature: a concrete, individuated physical system that serves as the seat of identity. Provided such structures remain spatially and temporally continuous, embodiment is preserved even if the underlying material differs radically from present-day human biology.
+
+(2) {\bf Causality}: causal continuity is strongly satisfied by cosmic engineering. The persistence of the self is achieved through uninterrupted physical processes governed by controlled laws of physics. Even in cases where the body or environment is substantially modified—such as transitioning from baryonic to non-baryonic substrates—the transformation occurs via deliberate, causally continuous processes. This aligns closely with causal theories of personal identity, which prioritize the maintenance of lawful cause-and-effect relations over material or psychological similarity alone.
+
+(3) {\bf Episodic memory}: episodic memory can be preserved so long as the engineered substrate supports the functional mechanisms required for encoding, storing, and retrieving autobiographical experiences. In principle, stable non-baryonic or exotic matter systems could implement memory architectures analogous to neural processes, allowing individuals to retain access to their past experiences as their own. Episodic memory need not be reloaded or reinterpreted but may persist through gradual adaptation or augmentation of the physical substrate.
+
+(4) {\bf Human-likeness}: cosmic engineering scores weakly for human-likeness. While engineered environments and substrates may preserve cognitive capacities, language, and social interaction, the phenomenology of experience may diverge significantly from the present human condition. Differences in sensory modalities, temporal perception, emotional grounding, or embodiment in non-baryonic matter could yield forms of experience that are phenomenologically alien. Although simulations and environmental controls could approximate human-like experience, it remains unclear whether such approximations would preserve the qualitative character of human consciousness or merely its outward behavior, introducing the hard problem of consciousness that also exists with mind-uploading. 
+
+(5) {\bf Epistemic accessibility}: cosmic engineering is verifiable in principle, as progress toward its prerequisites—such as particle stability, energy extraction, and spacetime manipulation—can be empirically observed and tested. Cosmic engineering unfolds within the domain of experimental physics and engineering. However, its epistemic accessibility is conditional on the eventual resolution of foundational problems in physics, including quantum gravity and the nature of dark matter and dark energy. As a result, while the strategy offers the strongest alignment between identity preservation and empirical science, it also makes the most demanding assumptions about the future scope of human knowledge and technological capability.
+
+\subsection{The Mathematical Universe Hypothesis and Anthropics}
+
+Max Tegmark’s Mathematical Universe Hypothesis (MUH) posits that all mathematically consistent structures exist as physical realities \citep{Tegmark1998_MUH,Tegmark2008}. Within this framework, a form of survival can be pursued by creating or identifying instances of oneself in the mathematical multi-verse. This strategy emphasizes the statistical prevalence of approximate copies of oneself rather than the continuity of a single, causally connected, physical entity. The advantage is that many consistent structures containing copies of an identity are immortal; some instantiations will survive indefinitely.
+
+This strategy is partially realized by mindful and transcendental meditative practices, which aim to reduce cognitive elaboration and attenuate attention to environmental particulars \citep{Travis2010}. However, the connection between  contemplative traditions—which seek to diminish attachment to self-conception \citep{Garfield2022}—and anthropic optimization for multiverse replication raises philosophical tensions: if the goal of meditation is to transcend or deconstruct the self, it is unclear whether preserving more instantiations of that self across universes aligns with or contradicts contemplative aims.
+
+(1) {\bf Embodiment}: in MUH- and anthropic-based survival strategies, embodiment is no longer grounded in persistence within a single physical system but instead in instantiation across mathematically consistent structures. This reframing treats embodiment as abstract realization rather than continuous physical presence, thereby abandoning the ordinary constraint that a person remains embodied by occupying one enduring spacetime trajectory.
+
+(2) {\bf Causality}: causal continuity is explicitly rejected by MUH-based strategies. Copies of an individual in other mathematical or physical universes do not arise through causal processes originating in the current self; instead, they exist timelessly as elements of the space of all consistent structures. However, anthropic refinements attempt to influence which copies are statistically more prevalent via causation.
+
+(3) {\bf Episodic memory}: episodic memory is preserved in a statistical and indirect sense. If all consistent structures exist, then some copies will contain memory states encoding experiences indistinguishable from those of the original individual. These memories are not inherited through psychological or physical transmission, but this criteria expressly does not require causality (as seen in the example with false memories). Interestingly, anthropic strategies, which favor more generic mental lives, discourages the creation of episodic memories because they distinguish one's past from the past of similar selves in the mathematical multiverse.
+
+(4) {\bf Human-likeness}: human-likeness is easily satisfied within MUH, since the space of mathematically consistent structures includes countless realizations of biologically normal humans embedded in familiar physical laws. Many instantiations will exhibit human morphology, cognition, emotion, and social behavior indistinguishable from present-day humans. However, the identity relevant to survival is no longer tied to any particular human individual but rather dispersed across a vast ensemble of similar or approximately similar selves. This smeared identity is drastically different from our current understanding of the epistemological boundaries of our self, but the ensemble can remain distinctly human.
+
+(5) {\bf Epistemic accessibility}: MUH- and anthropic-based strategies are not accessible. The Mathematical Universe Hypothesis is a speculative metaphysical interpretation rather than an empirically confirmed theory, and there is little agreement about what would constitute evidence that the mathematical multiverse exists. The application of the anthropic refinement of MUH is verifiable, by measurement of the complexity of one's mind and the amount of information about their environment in their mind. Consequently, these strategies can neither be confirmed nor falsified by first- or third-person evidence. They offer a form of survival that may be logically guaranteed if the MUH is true, but one that is actionable only through abstract reasoning about probability.
+
+\begin{table}[h!]
+\centering
+\setlength{\tabcolsep}{4pt}
+\caption{Evaluation of Proposed Survival Strategies}
+\label{tab:survival}
+\begin{tabular}{lccccc}
+\toprule
+&&&\textbf{Attribute of Personal Identity}&&\\
+\textbf{Strategy} 
+& Embodiment
+& Causality 
+& \makecell{Episodic Memory}
+& \makecell{Human-\\likeness}
+& \makecell{Epistemic\\accessibility}\\
+\midrule
+Mind-uploading                     & No & Yes & Yes & Yes$^{a}$ & Yes$^{a}$ \\
+Everettian quantum branching       & Yes & Yes & Yes & Yes & No \\
+Cosmic engineering                 & Yes & Yes & Yes & Yes$^{a}$ & Yes \\
+Mathematical anthropics            & No & No & Yes & Yes & No$^{b}$ \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+\footnotesize{
+Binary evaluation of proposed survival strategies against five identity-preservation criteria. Each entry indicates whether the strategy plausibly satisfies the criterion.\\
+$^{a}$ Assumes a resolution of the hard problem of consciousness.\\
+$^{b}$ The anthropic refinement of the MUH strategy is epistemically accessibility.
+}
+\end{table}
+
+\section{Discussion}
+
+Table~\ref{tab:survival} summarizes the preceding analysis by assigning a binary judgment to each combination of survival strategy and identity criterion. The binary (Yes/No) judgments in Table 1 inevitably oversimplify what are already highly speculative. Many criteria do not have a definitive binary resolution: mind-uploading arguably preserves ``some'' embodiment through computational substrates; quantum branching offers ``partial'' verifiability through consistency with quantum mechanics even if not directly observable. However, binary classification serves many methodological purposes. First, it forces explicit commitments. Second, it facilitates comparison: strategies satisfying four criteria are superior to those satisfying two. Third, it aligns with practical decision-making, which accounts for uncertainty and judgment beyond what is strictly proven.
+
+The strongest-performing strategies under this framework are Everettian quantum branching and cosmic engineering. Both preserve embodiment, causal continuity, episodic memory, and human-likeness by maintaining a physically continuous substrate for identity. Everettian quantum branching is theoretically elegant: assuming the Everett interpretation of quantum mechanics is correct, no technological intervention is required, and survival follows automatically from unitary evolution. Within surviving branches, individuals retain normal human bodies, memories, and experiences. However, this strength is paired with a decisive weakness—complete epistemic inaccessibility. Observers cannot verify survival in other branches, nor distinguish Everettian immortality from ordinary mortality at the level of experience. Survival may be guaranteed by the theory, yet remain forever unverifiable.
+
+Cosmic engineering, by contrast, emphasizes agency and empirical engagement. It proposes that sufficiently advanced civilizations could manipulate matter, energy, or spacetime to avert cosmological threats, preserving familiar forms of embodied human life. In principle, progress toward such capabilities would be observable and testable. Nevertheless, the technological demands are extraordinary, requiring near-complete mastery of fundamental physics. In effect, this strategy defers the problem of survival to a hypothetical future civilization.
+
+The Mathematical Universe Hypothesis and its anthropic refinements illustrate how metaphysical commitments reshape the concept of survival. Under MUH, survival is statistical rather than individual: if all mathematically consistent structures exist, then indefinitely surviving copies of any given person are guaranteed. However, this comes at the cost of abandoning causal continuity and individuated persistence. Anthropic optimization attempts to improve survival odds by maximizing replication, even proposing the deliberate simplification of mental life to increase the prevalence of identical or near-identical copies. While coherent within the framework, this approach strains ordinary intuitions about identity and raises ethical concerns about self-imposed cognitive impoverishment.
+
+For substrate-independent strategies (mind-uploading and MUH), the hard problem of consciousness \citep{Chalmers1995, Chalmers2017} remains a central obstacle—and importantly, not merely an epistemic problem but a metaphysical one. Functionalist theories \citep{Putnam1967, Dennett1991} hold that consciousness supervenes on functional organization, implying that any system implementing the right computations will be conscious. If functionalism is true, uploaded minds are conscious, and the hard problem dissolves into questions about functional isomorphism.
+
+However, biological naturalists \citep{Searle1992, Olson1997} and property dualists \citep{Chalmers1996} argue that phenomenal consciousness depends essentially on specific physical substrates or non-physical properties. On these views, computationally isomorphic systems might exhibit behavioral intelligence while lacking subjective experience—producing philosophical zombies \citep{Chalmers1996}.
+
+Our identity criteria cannot settle this debate, but they clarify what's at stake: if functionalism is false, mind-uploading fails to preserve not merely embodiment but the very capacity for first-person experience that grounds personhood on psychological theories. This would be a more fundamental failure than our analysis suggests.
+
+A broader pattern emerges from the comparison: there is an inverse relationship between technological feasibility and theoretical completeness. The most theoretically complete strategies—Everettian branching, cosmic engineering, and anthropic multiverse approaches—require either no technology at all or technology so advanced as to be effectively unreachable. The most technologically plausible strategy, mind-uploading, offers only partial satisfaction of our identity criteria. This tension suggests that the difficulty of cosmological survival is not merely an engineering problem, but a conceptual one, forcing explicit choices about which criteria are essential.
+
+\section{Conclusions}
+
+This paper has evaluated five broad classes of cosmological survival strategies according to five criteria drawn from competing theories of personal identity. Table 1 reveals a consistent pattern: strategies that best preserve identity's metaphysical features (Everettian branching, cosmic engineering) are either technologically infeasible or epistemically inaccessible, while practically implementable strategies (mind-uploading) necessarily compromise some identity-preserving features.
+
+\subsection{Practical Implications}
+
+These arguments have practical consequences for how we should pursue cosmological survival. We should
+\begin{enumerate}
+    \item reject pure replication strategies: MUH and quantum suicide approaches fail because they eliminate epistemic accessibility. Creating or identifying statistical copies is not survival.
+    \item continue to pursue high-energy physics. While cosmic engineering best preserves all identity criteria, we should proceed cautiously given uncertainty about false vacuum decay and whether non-baryonic substrates can support human-like experience.
+    \item maintain human-likeness as long as possible. Even if technologically capabilities and cosmological constraints encourage radical transformation, we should carefully consider transformations that challenge human-likeness in order to maximizes the period during which survival maintains authenticity.
+\end{enumerate}
+
+Mind-uploading occupies a philosophically intermediate but practically distinctive position. It preserves psychological continuity, memory, and causal dependence in a manner broadly consistent with functional accounts of identity, while abandoning biological embodiment. However, the hard problem of consciousness prevents us from confidently asserting that such continuity preserves the first-person point of view. Mind-uploading should therefore be regarded not as full survival, but as a defensible approximation—one that preserves many of the practical and interpersonal features of identity, even if the metaphysical status of subjective continuity remains unsettled. Its principal virtue is pragmatic: unlike Everettian and cosmic-engineering strategies that remain largely speculative and influence philosophical discourse more than near-term practice, mind-uploading is technologically incremental and partially verifiable with modern technology and techniques \citep{Rothblatt2014}. While it does not preserve biological embodiment, it offers concrete, testable continuities of memory, personality, and behavior \citep{Carballo2023,Wilkinson2025}.
+
+\subsection{Open Questions}
+
+Several questions remain unresolved. In physics and cosmology, cosmic engineering and quantum branching require answers and interpretations of quantum field theory, information theory, high-energy physics, and cosmology, which have limited empirical data. From a epistemological standpoint, claims about eternal physical processes must contend with the difficulty or impossibility of attaining certainty about physical laws, much less a Theory of Everything?
+
+Regarding questions in psychology, it is unclear if computational substrates can support phenomenal consciousness \citep{Chalmers2022}. Cognitive science may contribute by determining how minds can be reduced to information, how episodic memories are represented, and how consciousness arises in both human-like and non-human brains.
+
+Philosophically, how much transformation can persons undergo while remaining prudentially concerned about their futures? Does survival across cosmological timescales require accepting some indeterminacy in personal identity? If radical transformation is necessary for survival, is it better than death? Do we have moral obligations to pursue immortality, or would doing so constitute hubris? If only some identity criteria can be preserved, which should we prioritize?
+
+\subsection{Conclusion}
+
+We began by asking not whether immortality is possible in the view of cosmology, but to what extend specific cosmological survival strategies preserve personal identity. Our analysis reveals no strategy succeeds perfectly: all involve trade-offs between metaphysical adequacy, technological feasibility, and epistemic accessibility. Our conclusions indicate we should focus on strategies that give present persons reason to care about their future selves. This requires maintaining psychological connections, embodiment, and human-likeness to sustain narrative self-conception.
+
+We find that mind-uploading occupies a practical position as a near-term strategy. It makes far fewer assumptions about progress in the fields of physics and cosmology, while maintaining capabilities of personhood like memory preservation and human-likeness found in many theories of personal identity. For this reason, mind-uploading may be the best survival strategy to move from metaphysical speculation to empirical reality, even if it suffers from challenges from the hard problem of consciousness.
+
+Questions of immortality cannot be separated from questions about the distant future of human civilization and the universe. By clarifying which aspects of personal identity are upheld or rejected by strategies for immortality, we deepen our understanding of the universe and ourselves. And by striving to understand both, we give hope to those who won’t let go of the joy of life without an intellectual fight.
+
+\noindent
+
+\bibliography{isaac-bib}% common bib file
+%% if required, the content of .bbl file can be included here once bbl is generated
+%%\input sn-article.bbl
+
+\end{document}
